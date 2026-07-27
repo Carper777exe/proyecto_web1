@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAWW MINDS </title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2240%22 stroke=%22white%22 stroke-width=%224%22 stroke-dasharray=%226,6%22 fill=%22black%22/><text x=%2250%22 y=%2265%22 font-family=%22sans-serif%22 font-size=%2240%22 font-weight=%22900%22 fill=%22white%22 text-anchor=%22middle%22>RM</text></svg>">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+  <style>
+@font-face {
+  font-family: 'massacre';
+  src: url('../fonts/massacre.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'massacre', sans-serif;
+}
+
+    nav {
+      background-color: #000;
+    }
+    .brand-logo {
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+  body {
+    
+    background-image: url('https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZm56OWh1MGY1ZjJjM3Fra3hwZ2ppOHRlNGk4aGNidWRjOWhpeDVubCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KRw9s05Pq2Kk0/giphy.gif');
+    background-size: auto;
+    background-attachment: fixed; 
+
+    color: #FAFAFA;
+    
+}
+
+
+header {
+
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: transparent;
+  
+}
+
+
+section {
+  background-color: transparent; 
+  
+}
+    .product-card {
+      background-color: #1c1c1c;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .product-card:hover {
+      transform: scale(1.05);
+    }
+    .product-card img {
+      height: 280px;
+      object-fit: cover;
+    }
+    footer {
+    
+    background-color: #000000; 
+    padding: 2rem 0;
+    text-align: center;
+    
+    
+    color: #FFFFFF; 
+
+    
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6), 
+                0 0 20px rgba(0, 255, 255, 0.4); 
+    
+    border-top: 2px solid #ffebee ; 
+    box-shadow: 0 -2px 8px rgba(0, 255, 255, 0.2); 
+}
+
+
+.link-container {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 5px;
+    padding: 10px;
+    background-color: transparent; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    max-width: 900px; 
+    margin: 30px auto; 
+
+}
+
+
+.link-container a {
+  
+  flex-basis: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: auto;  
+  background-color: black;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.6), 
+                0 0 20px rgba(0, 255, 255, 0.4); 
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.link-container a:hover {
+    background-color: #007bff; 
+    color: #fff; 
+    transform: translateY(-3px); 
+    box-shadow: 0 6px 15px rgba(0, 123, 255, 0.4); 
+    border-color: #007bff; 
+} 
+
+.link-container a {
+    
+    display: block; 
+    padding: 12px 20px; 
+    text-align: center;
+    text-decoration: none;  
+    background-color: #1A1A1A; 
+    color: #FFFFFF; 
+    font-family: 'Arial Black', sans-serif;  
+    font-size: 18px;
+    letter-spacing: 1px;
+    border-radius: 4px;  
+    
+    transition: all 0.1s ease-out; 
+    
+    
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+.link-container a:hover {
+    background-color: #333333; 
+    cursor: pointer;
+    box-shadow: 0px 10px 18px rgba(0, 0, 0, 0.5); 
+}
+
+
+#nav-mobile > li {
+    
+    position: relative; 
+}
+.cupon-container{
+
+    max-width: 500px;
+
+    margin: 40px auto;
+
+    padding: 25px;
+
+    text-align: center;
+
+    background: rgba(0,0,0,0.85);
+
+    border: 1px solid #444;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.cupon-container h4{
+
+    margin-bottom: 10px;
+
+    color: white;
+
+    letter-spacing: 2px;
+}
+
+.cupon-container p{
+
+    color: #bdbdbd;
+
+    margin-bottom: 20px;
+}
+
+.cupon-container input{
+
+    width: 100%;
+
+    padding: 12px;
+
+    box-sizing: border-box;
+
+    background: transparent;
+
+    border: 1px solid #666;
+
+    color: white;
+
+    margin-bottom: 15px;
+}
+
+.cupon-container button{
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid white;
+
+    background: transparent;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.cupon-container button:hover{
+
+    background: white;
+
+    color: black;
+}
+
+
+.dropdown-content {
+    
+    display: none; 
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    background-color:#333 ; 
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1; 
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-content li a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: solid;
+    display: block; 
+    white-space: nowrap; 
+}
+
+.dropdown-content li a:hover {
+    background-color: #ddd;
+}
+
+#nav-mobile > li:hover > .dropdown-content {
+   display: block;
+
+}
+
+ .pulse {
+
+   animation: pulse-dark 4s infinite; 
+}
+/* --- CÓDIGO NUEVO PARA EL CARRITO --- */
+.cart-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+.cart-icon {
+    color: #FAFAFA;
+    font-size: 30px;
+    cursor: pointer;
+    text-shadow: 0 0 10px rgba(0,0,0,0.9);
+}
+.cart-count {
+    background-color: #ff0000;
+    color: white;
+    border-radius: 50%;
+    padding: 3px 7px;
+    font-size: 12px;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    line-height: 1;
+}
+.add-to-cart-btn {
+    background-color: #4db6ac;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+.add-to-cart-btn:hover {
+    background-color: transparent;
+}
+
+/* ==========================================
+   ESTILOS DEL MODAL OPTIMIZADOS PARA MATERIALIZE
+   ========================================== */
+
+/* El fondo oscuro translúcido que cubre TODA la pantalla */
+.mensaje-personalizado {
+    display: none; 
+    position: fixed !important; /* El !important evita que Materialize lo mueva al fondo */
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    background-color: rgba(0, 0, 0, 0.9) !important; /* Fondo oscuro denso para tapar el GIF */
+    z-index: 99999 !important; /* Por encima de cualquier navbar o botón */
+    
+    /* Flexbox nativo para obligarlo a centrarse */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* La tarjeta central con la estética de RAWW MINDS */
+.mensaje-contenido {
+    position: relative !important; /* Rompe el translate viejo que lo rompía */
+    background: #0d0d0d !important; /* Fondo negro sólido */
+    color: #FAFAFA !important;
+    padding: 40px 30px !important;
+    border: 2px solid #ffffff !important; /* Borde blanco nítido street-wear */
+    border-radius: 4px !important; /* Bordes rectos urbanos */
+    width: 90% !important;
+    max-width: 480px !important;
+    text-align: center !important;
+    font-family: 'massacre', sans-serif !important; /* Tu fuente original */
+    box-shadow: 0 0 35px rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Ajuste de los textos inyectados por JS */
+#textoMensaje {
+    font-size: 16px !important;
+    line-height: 1.8 !important;
+    letter-spacing: 1px !important;
+    margin: 0 0 10px 0 !important;
+    color: #FAFAFA !important;
+}
+
+/* La X para cerrar el modal */
+#cerrarMensaje {
+    position: absolute !important;
+    top: 10px !important;
+    right: 20px !important;
+    cursor: pointer !important;
+    font-size: 28px !important;
+    color: #ffffff !important;
+    font-family: sans-serif !important; /* Letra clara para la X */
+    transition: transform 0.2s ease, color 0.2s ease !important;
+}
+
+#cerrarMensaje:hover {
+    color: #ff0000 !important; /* Cambio a rojo en hover */
+    transform: scale(1.2) !important;
+}
+
+/* ==========================================
+   LOGO ORIENTAL INDUSTRIAL - RAWW MINDS
+   ========================================== */
+.logo-container {
+    position: relative;
+    display: inline-block;
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* El círculo de tinta japonés (Enso) con estética streetwear */
+.logo-circle {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 3px dashed #ffffff; /* Círculo de líneas discontinuas agresivas */
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2), inset 0 0 20px rgba(255, 255, 255, 0.1);
+    animation: spinLogo 25s linear infinite; /* Un giro muy lento y misterioso */
+}
+
+/* Ideograma oriental de fondo (Simboliza "Mente / Espíritu") */
+.logo-kanji {
+    position: absolute;
+    font-family: sans-serif; /* Para asegurar que agarre el carácter oriental */
+    font-size: 110px;
+    color: rgba(255, 255, 255, 0.08); /* Súper sutil para que flote en la oscuridad */
+    user-select: none;
+    font-weight: 900;
+}
+
+/* Las iniciales centrales con tu marca cruda */
+.logo-center-text {
+    position: relative;
+    font-family: 'massacre', sans-serif;
+    font-size: 54px;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: -2px;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.8), 
+                 0 0 30px rgba(255, 0, 0, 0.4); /* Destello blanco con un aura roja oculta */
+    z-index: 2;
+}
+
+/* Líneas cruzadas estilo "X" o marcas de corte subterráneo */
+.logo-container::before, .logo-container::after {
+    content: '';
+    position: absolute;
+    background: #ffffff;
+    opacity: 0.3;
+}
+.logo-container::before { width: 12px; height: 2px; top: 0; left: 50%; transform: translateX(-50%); }
+.logo-container::after { width: 2px; height: 12px; top: 50%; left: 0; transform: translateY(-50%); }
+
+/* Animación de rotación para el círculo exterior */
+@keyframes spinLogo {
+    100% { transform: rotate(360deg); }
+}
+
+ </style>
+
+</head>
+
+
+<body>
+
+<div class="cart-container">
+    <span class="cart-icon material-icons">shopping_cart</span>
+    <span class="cart-count" id="cart-counter">0</span>
+</div>
+<nav>
+    <div class="nav-wrapper container">
+        <a href="#" class="brand-logo">RAWW MINDS</a>
+
+        <ul id="nav-mobile" class="right hide-on-med-and-down">
+
+            <li>
+                <a class="dropdown-trigger" href="#!" data-target="catalogo-dropdown">
+                    Catálogo ⬇️
+                    <i class="material-icons right">arrow_drop_down</i>
+                </a>
+            </li>
+
+            <li><a href="#coleccion">Ultima Colección</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="contacto.html" class="link" target="_blank">Contacto</a></li>
+
+        </ul>
+    </div>
+</nav>
+
+
+<ul id='catalogo-dropdown' class='dropdown-content'>
+    <li><a href="Accesorios.html" target="_blank">Accesorios</a></li>
+    <li><a href="Hoodies.html" target="_blank">Hoodies</a></li>
+</ul>
+ <header>
+    <div class="container">
+        
+        <div class="logo-container">
+            <div class="logo-circle"></div>
+            <div class="logo-kanji">心</div> <div class="logo-center-text">R·M</div>
+        </div>
+
+        <h1 style="margin-top: 10px;">La estética del caos.</h1>
+        <a href="#coleccion" class="btn-large pulse">Ver Última Colección</a>
+        
+    </div>
+</header>
+    <section id="coleccion" class="section">
+    <div class="container">
+      <h2 class="center-align">Colección Destacada</h2>
+      <div class="row">
+          
+        <div class="col s12 m4">
+          <div class="product-card card">
+            <div class="card-image">
+              <img src="../imgs/y2k.jpg" alt="Camisa Raww">
+            </div>
+            <div class="card-content">
+              <span class="card-title" data-name="Camisa y2k">Camisa y2k</span>
+              <p data-price="79900">$79.900</p>
+              <button class="add-to-cart-btn" onclick="addToCart('Camisa y2k', 79900)">Añadir al Carrito</button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col s12 m4">
+          <div class="product-card card">
+            <div class="card-image">
+              <img src="../imgs/sudadera.jpg" alt="Sudadera Raww">
+            </div>
+            <div class="card-content">
+              <span class="card-title" data-name="Sudadera raww">Sudadera raww</span>
+              <p data-price="129900">$129.900</p>
+              <button class="add-to-cart-btn" onclick="addToCart('Sudadera raww', 129900)">Añadir al Carrito</button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col s12 m4">
+          <div class="product-card card">
+            <div class="card-image">
+              <img src="../imgs/Chaqueta.jpg" alt="Chaqueta Raww">
+            </div>
+            <div class="card-content">
+              <span class="card-title" data-name="Hoodie grey">Hoodie grey</span>
+              <p data-price="189900">$189.900</p>
+              <button class="add-to-cart-btn" onclick="addToCart('Hoodie grey', 189900)">Añadir al Carrito</button>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+  <div class="cupon-container">
+
+    <h4>🎟 CUPÓN VIP</h4>
+
+    <p>Obtén descuentos exclusivos en RAWW MINDS</p>
+
+    <input
+        type="text"
+        id="codigoCupon"
+        placeholder="Código de descuento"
+    >
+
+    <button onclick="validarCupon()">
+        APLICAR CUPÓN
+    </button>
+
+</div>
+  
+  <section id="nosotros" class="section">
+    <div class="container">
+      <h2 class="center-align">Más Sobre Nosotros</h2>
+      <p class="flow-text center-align">En <b>RAWW MINDS</b> mezclamos lo urbano con la creatividad cruda. Nuestra ropa está diseñada para mentes libres, auténticas y con estilo propio.</p>
+    </div>
+
+    <div class="container center-align" style="margin-bottom: 15px;">
+        <h5 class="title">Contáctanos ⬇️ </h5>
+    </div>
+    
+    <div class="link-container">
+        <a href="https://www.facebook.com/mauricio.cardozo.10004694/" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/carperr.exe/" target="_blank">Instagram</a>
+        <a href="https://web.whatsapp.com/" target="_blank">WhatsApp</a>
+    </div>
+    <div class="link-container">
+    <a href="https://www.facebook.com/..." target="_blank">Facebook</a>
+    <a href="https://www.instagram.com/..." target="_blank">Instagram</a>
+    <a href="https://web.whatsapp.com/" target="_blank">WhatsApp</a>
+</div>
+
+  </section>
+
+<footer>
+    <p>RAWW MINDS    ---          @CARPER</p>
+ </footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+<script>
+    // --- LÓGICA DEL CARRITO (CÓDIGO NUEVO) ---
+    const CART_KEY = 'rawMindsCart';
+
+    function getCart() {
+        const cartJSON = localStorage.getItem(CART_KEY);
+        return cartJSON ? JSON.parse(cartJSON) : [];
+    }
+
+    function saveCart(cart) {
+        localStorage.setItem(CART_KEY, JSON.stringify(cart));
+    }
+
+    function updateCartCounter() {
+        const cart = getCart();
+        const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+        document.getElementById('cart-counter').textContent = totalItems;
+    }
+
+    function addToCart(name, price) {
+        const cart = getCart();
+        const numericPrice = parseFloat(price);
+
+        const existingItem = cart.find(item => item.name === name);
+
+        if (existingItem) {
+            existingItem.quantity += 1;
+        } else {
+            cart.push({
+                name: name,
+                price: numericPrice,
+                quantity: 1
+            });
+        }
+
+        saveCart(cart);
+        updateCartCounter();
+        M.toast({html: `<i class="material-icons left">add_shopping_cart</i> ${name} añadido al carrito.`, classes: 'deep-orange'});
+    }
+    // --- FIN LÓGICA DEL CARRITO ---
+
+    document.addEventListener('DOMContentLoaded', function() {
+        // Inicialización de Materialize (Existente)
+        var elems = document.querySelectorAll('.dropdown-trigger');
+        var options = {
+            hover: true, 
+            coverTrigger: false 
+        };
+        M.Dropdown.init(elems, options);
+
+        // Inicializa el contador del carrito al cargar la página (NUEVO)
+        updateCartCounter();
+
+        // Código Parallax (Existente - Corregido para evitar errores)
+        // Ya que tu header no tiene id="parallax-header", la lógica se aplicará
+        // al fondo del body (que es donde tienes el GIF fixed) si el header se ignora.
+        const headerElement = document.querySelector('header');
+        document.addEventListener('mousemove', (e) => {
+            const x = e.clientX;
+            const y = e.clientY;
+            const moveX = (x / window.innerWidth - 0.5) * -20;
+            const moveY = (y / window.innerHeight - 0.5) * -20;
+            
+            // Si quieres que el GIF del body se mueva:
+            document.body.style.backgroundPosition = `calc(50% + ${moveX}px) calc(50% + ${moveY}px)`;
+        });
+        
+    });
+
+    
+</script>
+<script src="../models/logic.js"></script>
+<script src="../models/controller.js"></script>
+
+<script>
+    controlAcceso(2);
+</script>
+<div id="mensajePersonalizado" class="mensaje-personalizado" style="display: none !important;">
+    <div class="mensaje-contenido">
+        <span id="cerrarMensaje">&times;</span>
+        <p id="textoMensaje"></p>
+    </div>
+</div>
+
+</div>
+</body>
+</html>
