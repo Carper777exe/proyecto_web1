@@ -1,0 +1,18 @@
+[
+  {
+    "codigo": "RAW10",
+    "descuento": 10
+  },
+  {
+    "codigo": "HOODIE20",
+    "descuento": 20
+  },
+  {
+    "codigo": "FIRULO30",
+    "descuento": 30
+  },
+ { 
+   "codigo" : "LUNISMIA90",
+   "descuento" : 90
+ }
+]

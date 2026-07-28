@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto - RAWW MINDS</title>
+  <link rel="icon" href="imgs/unoo.jpg" type=imgs/jpg>
+
+  
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+  
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <style>
+    @font-face {
+  font-family: 'massacre';
+  src: url('fonts/massacre.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+    body {
+
+   
+    background-image: url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2RpYnNiMThseGVmc3AycmxhdWRmNGdobHBjbjVueHc0ZmlwZTVpayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LEk84TIqESebe/giphy.gif'); 
+    
+ 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    
+   
+    min-height: 100vh;
+    color: white;
+    text-align: center;
+    font-family: sans-serif;
+    padding-top: 100px;
+
+
+      background-color: #0a0a0a;
+      color:#ffffff ;
+       font-family: 'massacre', sans-serif;
+    }
+    .contact-section {
+      padding: 60px 0;
+    }
+    .contact-card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow:#ffffff;
+    }
+    input, textarea {
+      color: #fff !important;
+    }
+    .input-field label {
+      color: #bbb;
+    }
+    
+    .input-field textarea:focus + label {
+      color: #00e5ff !important;
+    }
+    .input-field input:focus,
+    .input-field textarea:focus {
+      border-bottom: 1px solid #e1bee7  !important;
+      box-shadow: 0 1px 0 0 #ffffff !important;
+    }
+    .btn-cyber {
+      background: linear-gradient(90deg, #0677, #FF0000 );
+      border-radius: 30px;
+      box-shadow: 0 0 15px #FF0000 ;
+    }
+    .btn-cyber:hover {
+      box-shadow: 0 0 25px #ffffff;
+    }
+    .pulse {
+            animation: pulse-dark 2s infinite; 
+        }
+    .button btn { 
+    background-color:#ffffff ;
+   
+      }
+       footer {
+    
+    background-color: #000000; 
+    padding: 2rem 0;
+    text-align: center;
+    
+    
+    color: #FFFFFF; 
+
+   
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6), 
+                 0 0 20px rgba(0, 255, 255, 0.4); 
+    
+    border-top: 2px solid #ffebee ; 
+    box-shadow: 0 -2px 8px rgba(0, 255, 255, 0.2); 
+}
+
+  </style>
+</head>
+
+<body>  
+  
+      <div class="center-align" style="margin-bottom: 30px;">
+        <a href="index.html" class="btn waves-effect waves-light deep-blue pulse">
+          <i class="material-icons left">arrow_back</i> Volver al Inicio
+        </a>
+      </div>
+  <section class="contact-section container">
+    <h3 class="center-align">Conoce más de nosotros</h3>
+
+    <p class="center-align grey-text text-lighten-1">
+      ¿Tienes alguna duda o quieres colaborar con nosotros? Escríbenos!!!
+    </p>
+
+    <div class="row">
+      <div class="col s12 m8 offset-m2">
+        <div class="contact-card z-depth-3">
+          <form>
+            <div class="input-field">
+              <i class="material-icons prefix">account_circle</i>
+              <input id="nombre" type="text" required>
+              <label for="nombre">Nombre</label>
+            </div>
+
+            <div class="input-field">
+              <i class="material-icons prefix">email</i>
+              <input id="email" type="email" required>
+              <label for="email">Correo Electrónico</label>
+            </div>
+
+            <div class="input-field">
+              <i class="material-icons prefix">message</i>
+              <textarea id="mensaje" class="materialize-textarea" required></textarea>
+              <label for="mensaje">Mensaje</label>
+            </div>
+
+            <div class="center-align">
+              <button class="btn-large pulse" type="submit">
+                Enviar Mensaje
+                <i class="material-icons right">send</i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+
+<footer>
+    <p>2025 RAWW MINDS — Originales en todo.- @CARPER</p>
+  </footer>
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+</body>
+</html>

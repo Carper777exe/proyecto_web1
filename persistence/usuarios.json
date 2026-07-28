@@ -1,0 +1,104 @@
+[
+  {
+    "nombre": "mauricio ",
+    "email": "cardozo.ruido666@gmail.com",
+    "edad": 25
+  },
+  {
+    "nombre": "mauricio ",
+    "email": "kamzor.exp99@gmail.com",
+    "edad": 40
+  },
+  {
+    "nombre": "mauricio ",
+    "email": "Disney+89@netwpe.com",
+    "edad": 50
+  },
+  {
+    "nombre": "juber",
+    "email": "jubermauriciocardozoperez@gmail.com",
+    "edad": 24,
+    "descuento": 24
+  },
+  {
+    "nombre": "pablo morza",
+    "email": "pepe@bebitas.com",
+    "fechaNacimiento": "2002-04-08",
+    "ciudad": "tunja",
+    "telefono": "3155783922",
+    "edad": 24,
+    "descuento": 24
+  },
+  {
+    "nombre": "LUNA MARIA",
+    "email": "lunisnino@gmail.com",
+    "fechaNacimiento": "2006-11-24",
+    "ciudad": "Tunja",
+    "telefono": "312884891",
+    "edad": 19,
+    "descuento": 19
+  },
+  {
+    "nombre": "MANZANA",
+    "email": "MANZA@GMAIL.COM",
+    "fechaNacimiento": "2002-06-07",
+    "ciudad": "TUNJA",
+    "telefono": "56544565",
+    "edad": 23,
+    "descuento": 23
+  },
+  {
+    "nombre": "mauricio ",
+    "email": "cardozoperezmauricio@gmail.com",
+    "fechaNacimiento": "2002-08-07",
+    "ciudad": "Tunja",
+    "telefono": "3155837434",
+    "edad": 23,
+    "descuento": 23
+  },
+  {
+    "nombre": "Julio",
+    "email": "julito77@gmail.com",
+    "fechaNacimiento": "2002-08-02",
+    "ciudad": "duitama",
+    "telefono": "3433333",
+    "edad": 23,
+    "descuento": 23
+  },
+  {
+    "nombre": "juan",
+    "email": "emilio2@gmail.com",
+    "fechaNacimiento": "2002-02-22",
+    "ciudad": "paipa",
+    "telefono": "3333333333",
+    "edad": 24,
+    "descuento": 24
+  },
+  {
+    "nombre": "pablito",
+    "email": "232323@gmal.com",
+    "fechaNacimiento": "2005-11-11",
+    "ciudad": "Tunja",
+    "telefono": "3433222",
+    "edad": 20,
+    "descuento": 20
+  },
+  {
+    "nombre": "fabio",
+    "email": "fabio@gmail.com",
+    "fechaNacimiento": "2001-02-02",
+    "ciudad": "tuta",
+    "telefono": "333333333333333333333",
+    "edad": 25,
+    "descuento": 25
+  },
+  {
+    "nombre": "pepe",
+    "email": "3434@gmail.com",
+    "fechaNacimiento": "2002-11-11",
+    "ciudad": "DUITAMA",
+    "telefono": "111111111111111",
+    "edad": 23,
+    "descuento": 23
+  }
+]
